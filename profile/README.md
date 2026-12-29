@@ -2,7 +2,7 @@
 
 **《文明时代 3 / Age of History 3》Mod 加载器与工具链**
 
-面向 PC（Windows / Linux via Wine）与 Android 的 Mod 加载、运行时 API、安装诊断与发布工具。当前主线版本 **0.9.3**，`loaderApi` 兼容契约已冻结；加载器主线计划在 **1.0** 开放源码。
+面向 PC（Windows / Linux via Wine）与 Android 的 Mod 加载、运行时 API、安装诊断与发布工具。当前主线版本 **0.9.4**，`loaderApi` 兼容契约已冻结；加载器主线计划在 **1.0** 开放源码。
 
 > 本组织只提供加载器、API、工具、示例与文档，不包含任何游戏文件、APK、游戏类或游戏资源；使用前请自备合法游戏副本。
 
@@ -20,7 +20,7 @@
 
 - **PC 运行时**：Sponge Mixin / ASM 字节码变换、数据/资源/语言覆盖、JSON 补丁、规则、脚本、代码 Mod、Scene2D UI、事件与动作 API，以及安装、升级、回滚、诊断、安全模式和启动恢复。
 - **Android**：APK 改包与重签名工具、移动运行时 DEX、固定 Hook 包装点、数据/规则覆盖与 DEX 代码 Mod 加载；Mixin 通过 PC 侧翻译器转换为 Android Hook。
-- **API 兼容性**：`loaderApi` 使用 SemVer 范围校验；0.9.3 已固化 API 冻结与兼容规范（0.9.0+ / 1.0），详见各仓库的 `docs/API_STABILITY.md`。
+- **API 兼容性**：`loaderApi` 使用 SemVer 范围校验；自 0.9.3 起固化 API 冻结与兼容规范（0.9.0+ / 1.0），详见各仓库的 `docs/API_STABILITY.md`。
 - **发布与工程**：GitHub Actions 测试/发布、可复现打包、`.sha256` 校验、签名与更新检查；发布资产统一通过各仓库的 **GitHub Releases** 分发，`release/` / `dist/` 不入库。
 
 ## 文档与社区
