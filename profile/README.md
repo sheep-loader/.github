@@ -15,6 +15,7 @@
 | [`sheep-loader`](https://github.com/sheep-loader/sheep-loader) | 电脑端加载器、`sheep-api`、`sheep-installer` 与文档/示例。支持 Mixin/ASM（22 个目标类 / 67 条钩子）、数据与语言覆盖、JSON 补丁、声明式规则、JavaScript 脚本沙箱、代码模组、Scene2D 自定义界面、模组管理器、诊断/回滚/安全模式、签名与更新检查。 | GPL-3.0-or-later 或经书面授权的 Sheep Authorized Closed-Source License |
 | [`sheep-loader-android`](https://github.com/sheep-loader/sheep-loader-android) | Sheep Mobile：Android 安装包本地改包与重签名工具、手机运行时 DEX、共享电脑端基线；支持数据/规则/语言覆盖与 DEX 代码模组。 | 同上（双许可） |
 | [`sheep-android-mixin`](https://github.com/sheep-loader/sheep-android-mixin) | Android Mixin 翻译最小可行版本：把 JVM Mixin 模组翻译为 Android 固定钩子事件后端（`@Inject` 的 `HEAD` / `RETURN` / `TAIL`，当前 13 个目标方法）。 | 同上（双许可） |
+| [`sheep-adwaita`](https://github.com/sheep-loader/sheep-adwaita) | Sheep Adwaita Theme：GTK4 / libadwaita 风格的共享 Scene2D 界面主题与可复用组件库，支持 PC + Android；包含程序化浅/深色令牌、按钮/输入/列表/卡片/对话框/Toast 等控件，以及双语主题 Demo / 设置页。 | 同上（双许可） |
 | [`sheep-mods`](https://github.com/sheep-loader/sheep-mods) | 可独立安装的示例与实用模组：FontFix 中文字体修复、玄星汉化 v2.34 转换包、8218 彩蛋模组，以及构建工具。 | 各组件/第三方许可证分别适用（含 OFL 1.1、CC BY-NC-SA 4.0 等） |
 | `sheep-crypto` | **私有闭源组件**：`sheep-crypt-v1` 加密模组运行时、打包工具与参考密钥服务端。不在此组织开源范围内。 | 专有许可；已授权 **夜莺** 使用、修改和分发；编译产物可免费再分发，但须保留 `Based on sheep-loader` 与 `Copyright (C) 2026 sheep_mc` |
 
@@ -34,7 +35,7 @@
 
 ## 许可证与边界
 
-- `sheep-loader`、`sheep-loader-android`、`sheep-android-mixin`：**GPL-3.0-or-later** 或 **Sheep Authorized Closed-Source License** 双许可；闭源选项须事先取得版权持有人 `sheep_mc` 的书面授权，并保留 `Based on sheep-loader` 与版权声明。
+- `sheep-loader`、`sheep-loader-android`、`sheep-android-mixin`、`sheep-adwaita`：**GPL-3.0-or-later** 或 **Sheep Authorized Closed-Source License** 双许可；闭源选项须事先取得版权持有人 `sheep_mc` 的书面授权，并保留 `Based on sheep-loader` 与版权声明。
 - `sheep-crypto`：私有闭源软件，不属于 GPL 或其他开源许可证范围；仅按 `LICENSE` 与另行书面授权使用。编译后的二进制可免费再分发，但必须保留 `Based on sheep-loader` 与 `Copyright (C) 2026 sheep_mc`。
 - `sheep-mods` 中的第三方字体、汉化文本与素材遵循各自许可证与声明，详见对应目录的 `THIRD-PARTY-NOTICES.md`、`.meta/NOTICE.md`。
 - 本组织不包含《文明时代 3》游戏文件、游戏类、安卓安装包或受版权保护的资源；请勿将本项目用于绕过游戏许可、第三方数字版权管理或侵犯他人版权。
