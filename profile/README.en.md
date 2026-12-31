@@ -4,7 +4,7 @@
 
 **Mod Loader and Toolchain for *Age of History 3***
 
-Mod loading, runtime API, installation diagnostics, and release tools for PC (Windows and Linux via Wine) and Android. The current mainline version is **0.9.6**; the `loaderApi` compatibility contract is frozen, and the loader mainline is planned to become open source at **1.0**.
+Mod loading, runtime API, installation diagnostics, and release tools for PC (Windows and Linux via Wine) and Android. The current mainline version is **0.9.7**; the `loaderApi` compatibility contract is frozen, and the loader mainline is planned to become open source at **1.0**.
 
 > This organization only provides the loader, API, tools, examples, and documentation. It does not include any game files, APKs, game classes, or game assets. Please provide your own legal copy of the game before use.
 
