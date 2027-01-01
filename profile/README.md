@@ -17,7 +17,7 @@
 | [`sheep-android-mixin`](https://github.com/sheep-loader/sheep-android-mixin) | Android Mixin 翻译最小可行版本：把 JVM Mixin 模组翻译为 Android 固定钩子事件后端（`@Inject` 的 `HEAD` / `RETURN` / `TAIL`，当前 13 个目标方法）。 | 同上（双许可） |
 | [`sheep-adwaita`](https://github.com/sheep-loader/sheep-adwaita) | Sheep Adwaita Theme：GTK4 / libadwaita 风格的共享 Scene2D 界面主题与可复用组件库，支持 PC + Android；包含程序化浅/深色令牌、按钮/输入/列表/卡片/对话框/Toast 等控件，以及双语主题 Demo / 设置页。 | 同上（双许可） |
 | [`sheep-mods`](https://github.com/sheep-loader/sheep-mods) | 可独立安装的示例与实用模组：FontFix 中文字体修复、玄星汉化 v2.34 转换包、8218 彩蛋模组，以及构建工具。 | 各组件/第三方许可证分别适用（含 OFL 1.1、CC BY-NC-SA 4.0 等） |
-| `sheep-crypto` | **私有闭源组件**：`sheep-crypt-v1` 加密模组运行时、打包工具与参考密钥服务端。不在此组织开源范围内。 | 专有许可；已授权 **夜莺** 使用、修改和分发；编译产物可免费再分发，但须保留 `Based on sheep-loader` 与 `Copyright (C) 2026 sheep_mc` |
+| `sheep-crypto` | **私有闭源组件**：`sheep-crypt-v1` 加密模组运行时、打包工具与参考密钥服务端。不在此组织开源范围内。 | 专有许可；编译产物可免费再分发，但须保留 `Based on sheep-loader` 与 `Copyright (C) 2026 sheep_mc` |
 
 ## 核心能力
 
