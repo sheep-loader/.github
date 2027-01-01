@@ -4,7 +4,7 @@
 
 **Mod Loader and Toolchain for *Age of History 3***
 
-Mod loading, runtime API, installation diagnostics, and release tools for PC (Windows and Linux via Wine) and Android. The current mainline version is **1.0.0**; the `loaderApi` compatibility contract is frozen, and the PC loader mainline is now open source with a public repository at **1.0.0**.
+Mod loading, runtime API, installation diagnostics, and release tools for PC (Windows and Linux via Wine) and Android. The current mainline version is **1.0.0**; the `loaderApi` compatibility contract is frozen, and both the PC loader and Android mainlines are now open source with public repositories at **1.0.0**.
 
 > This organization only provides the loader, API, tools, examples, and documentation. It does not include any game files, APKs, game classes, or game assets. Please provide your own legal copy of the game before use.
 
@@ -13,7 +13,7 @@ Mod loading, runtime API, installation diagnostics, and release tools for PC (Wi
 | Repository | Contents | License |
 |---|---|---|
 | [`sheep-loader`](https://github.com/sheep-loader/sheep-loader) | **Public repository** (currently **1.0.0**): PC-side loader, `sheep-api`, `sheep-installer`, and documentation/examples. Supports Mixin/ASM (22 target classes / 67 hooks), data and language overrides, JSON patches, declarative rules, a JavaScript script sandbox, code mods, Scene2D custom UI, Mod Manager, diagnostics/rollback/safe mode, signatures, and update checks. | GPL-3.0-or-later or the Sheep Authorized Closed-Source License under written authorization |
-| [`sheep-loader-android`](https://github.com/sheep-loader/sheep-loader-android) | Sheep Mobile: Android APK local repackaging/resigning tools, mobile runtime DEX, and a shared PC baseline; supports data/rule/language overrides and DEX code mods. | Same as above (dual-licensed) |
+| [`sheep-loader-android`](https://github.com/sheep-loader/sheep-loader-android) | **Public repository** (currently **1.0.0**): Sheep Mobile, Android APK local repackaging/resigning tools, mobile runtime DEX, and a shared PC baseline; supports data/rule/language overrides and DEX code mods. | Same as above (dual-licensed) |
 | [`sheep-android-mixin`](https://github.com/sheep-loader/sheep-android-mixin) | Android Mixin translation MVP: translates JVM Mixin mods into a fixed Hook event backend on Android (`HEAD` / `RETURN` / `TAIL` for `@Inject`; currently 13 target methods). | Same as above (dual-licensed) |
 | [`sheep-adwaita`](https://github.com/sheep-loader/sheep-adwaita) | Sheep Adwaita Theme: a GTK4 / libadwaita-inspired shared Scene2D UI theme and reusable component library for PC + Android; includes procedural light/dark tokens, buttons/inputs/lists/cards/dialogs/Toast and other widgets, plus a bilingual theme demo / settings page. | Same as above (dual-licensed) |
 | [`sheep-mods`](https://github.com/sheep-loader/sheep-mods) | Standalone example and utility mods: the `sheep-fontfix` Chinese font fix (independent implementation, unrelated to 团协会; source in `font_chinese_fix/`), the Xuanxing Chinese localization v2.34 conversion package, the 8218 easter egg mod, and build tools. | Component-specific and third-party licenses apply separately (including OFL 1.1, CC BY-NC-SA 4.0, etc.) |
