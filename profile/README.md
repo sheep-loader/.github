@@ -4,7 +4,7 @@
 
 **《文明时代 3》模组加载器与工具链**
 
-面向电脑端（Windows / Linux，后者通过 Wine 运行）与 Android 的模组加载、运行时接口、安装诊断与发布工具。当前主线版本 **0.9.7**，`loaderApi` 兼容契约已冻结；加载器主线计划在 **1.0** 开放源代码。
+面向电脑端（Windows / Linux，后者通过 Wine 运行）与 Android 的模组加载、运行时接口、安装诊断与发布工具。当前主线版本 **1.0.0**，`loaderApi` 兼容契约已冻结；PC 端加载器主线已在 **1.0.0** 正式开源并公开仓库。
 
 > 本组织只提供加载器、接口、工具、示例与文档，不包含任何游戏文件、安卓安装包、游戏类或游戏资源；使用前请自备合法游戏副本。
 
@@ -12,7 +12,7 @@
 
 | 仓库 | 内容 | 许可证 |
 |---|---|---|
-| [`sheep-loader`](https://github.com/sheep-loader/sheep-loader) | 电脑端加载器、`sheep-api`、`sheep-installer` 与文档/示例。支持 Mixin/ASM（22 个目标类 / 67 条钩子）、数据与语言覆盖、JSON 补丁、声明式规则、JavaScript 脚本沙箱、代码模组、Scene2D 自定义界面、模组管理器、诊断/回滚/安全模式、签名与更新检查。 | GPL-3.0-or-later 或经书面授权的 Sheep Authorized Closed-Source License |
+| [`sheep-loader`](https://github.com/sheep-loader/sheep-loader) | **公开仓库**（当前 **1.0.0**）：电脑端加载器、`sheep-api`、`sheep-installer` 与文档/示例。支持 Mixin/ASM（22 个目标类 / 67 条钩子）、数据与语言覆盖、JSON 补丁、声明式规则、JavaScript 脚本沙箱、代码模组、Scene2D 自定义界面、模组管理器、诊断/回滚/安全模式、签名与更新检查。 | GPL-3.0-or-later 或经书面授权的 Sheep Authorized Closed-Source License |
 | [`sheep-loader-android`](https://github.com/sheep-loader/sheep-loader-android) | Sheep Mobile：Android 安装包本地改包与重签名工具、手机运行时 DEX、共享电脑端基线；支持数据/规则/语言覆盖与 DEX 代码模组。 | 同上（双许可） |
 | [`sheep-android-mixin`](https://github.com/sheep-loader/sheep-android-mixin) | Android Mixin 翻译最小可行版本：把 JVM Mixin 模组翻译为 Android 固定钩子事件后端（`@Inject` 的 `HEAD` / `RETURN` / `TAIL`，当前 13 个目标方法）。 | 同上（双许可） |
 | [`sheep-adwaita`](https://github.com/sheep-loader/sheep-adwaita) | Sheep Adwaita Theme：GTK4 / libadwaita 风格的共享 Scene2D 界面主题与可复用组件库，支持 PC + Android；包含程序化浅/深色令牌、按钮/输入/列表/卡片/对话框/Toast 等控件，以及双语主题 Demo / 设置页。 | 同上（双许可） |
