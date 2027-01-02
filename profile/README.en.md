@@ -8,8 +8,6 @@ Mod loading, runtime API, installation diagnostics, and release tools for PC (Wi
 
 > This organization only provides the loader, API, tools, examples, and documentation. It does not include any game files, APKs, game classes, or game assets. Please provide your own legal copy of the game before use.
 
-> **Response to plagiarism claims:** The rainfall team should first learn how to copy sheep-loader properly before discussing whether I plagiarized them. Related articles: [`like_rf`](https://github.com/sheep-loader/like_rf).
-
 ## Repositories
 
 | Repository | Contents | License |
